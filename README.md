@@ -1,5 +1,9 @@
 # Our Home
 
+## Built with Grok
+
+This project was built mostly with [Grok](https://grok.com) by xAI, used for architecture, code generation and iteration, with ChatGPT and Claude used to finish and polish it.
+
 A private household app. It is not a public product: every route except
 `/login` and a few static/health endpoints is denied unless signed in
 (deny-by-default, see `src/proxy.ts` and `src/server/auth/access.ts`).
